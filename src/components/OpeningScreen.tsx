@@ -8,6 +8,7 @@ import {
   StorybookImage,
 } from './Illustrations';
 import { burstOpeningCelebration } from '../utils/confetti';
+import { withBasePath } from '../utils/assets';
 
 interface OpeningScreenProps {
   onOpenWorld: () => void;
@@ -25,7 +26,9 @@ const BURST_ITEMS = [
   { id: 8, icon: '🐒', x: 115, y: 55 },
 ];
 
-const WELCOME_PANDA_IMG = '/src/assets/images/panda_birthday_welcome_1797499417952.jpg';
+const WELCOME_PANDA_IMG = withBasePath(
+  'src/assets/images/panda_birthday_welcome_1797499417952.jpg'
+);
 
 export function OpeningScreen({ onOpenWorld, onStartSurprise }: OpeningScreenProps) {
   const [isOpening, setIsOpening] = useState(false);

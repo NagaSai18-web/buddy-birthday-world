@@ -8,6 +8,7 @@ import {
   StorybookImage,
   TeddyBearIllustration,
 } from './Illustrations';
+import { withBasePath } from '../utils/assets';
 
 interface PhotoMemoriesPageProps {
   photos: PhotoView[];
@@ -29,7 +30,9 @@ interface PhotoMemoriesPageProps {
   onAddMemorySlot: () => Promise<void>;
 }
 
-const TEDDY_IMG = '/src/assets/images/teddy_flowers_scrapbook_1797499417656.jpg';
+const TEDDY_IMG = withBasePath(
+  'src/assets/images/teddy_flowers_scrapbook_1797499417656.jpg'
+);
 
 export function PhotoMemoriesPage({
   photos,

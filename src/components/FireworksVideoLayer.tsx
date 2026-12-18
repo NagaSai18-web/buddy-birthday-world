@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { withBasePath } from '../utils/assets';
 
 interface FireworksVideoLayerProps {
   active: boolean;
@@ -8,7 +9,9 @@ interface FireworksVideoLayerProps {
   positionMode?: 'fixed' | 'absolute';
 }
 
-const FIREWORKS_VIDEO_SRC = '/assets/aistudio/14740205_2160_3840_30fps_0b734314.mp4';
+const FIREWORKS_VIDEO_SRC = withBasePath(
+  'assets/aistudio/14740205_2160_3840_30fps_0b734314.mp4'
+);
 
 export function FireworksVideoLayer({
   active,

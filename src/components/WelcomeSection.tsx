@@ -8,11 +8,14 @@ import {
   PandaAndMonkeyDuo,
   StorybookImage,
 } from './Illustrations';
+import { withBasePath } from '../utils/assets';
 
 const TYPEWRITER_MESSAGE =
   'Today is all about you, Buddy. So get comfortable, smile a little, and explore the surprises waiting for you—one magical page at a time.';
 
-const FRIENDSHIP_IMG = '/src/assets/images/panda_monkey_friendship_1797499416663.jpg';
+const FRIENDSHIP_IMG = withBasePath(
+  'src/assets/images/panda_monkey_friendship_1797499416663.jpg'
+);
 
 export function WelcomeSection() {
   const [displayedCount, setDisplayedCount] = useState(0);

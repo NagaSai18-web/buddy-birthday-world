@@ -6,13 +6,18 @@ import {
   PandaAndMonkeyDuo,
   StorybookImage,
 } from './Illustrations';
+import { withBasePath } from '../utils/assets';
 
 interface DreamyFinalePageProps {
   onReplayJourney: () => void;
 }
 
-const NIGHT_SKY_IMG = '/src/assets/images/dreamy_moon_night_sky_1797499417920.jpg';
-const FRIENDSHIP_IMG = '/src/assets/images/panda_monkey_friendship_1797499416663.jpg';
+const NIGHT_SKY_IMG = withBasePath(
+  'src/assets/images/dreamy_moon_night_sky_1797499417920.jpg'
+);
+const FRIENDSHIP_IMG = withBasePath(
+  'src/assets/images/panda_monkey_friendship_1797499416663.jpg'
+);
 
 const STARS = [
   { id: 1, left: '9%', top: '14%', size: 15, delay: '0s' },
